@@ -1,5 +1,7 @@
 # UCS503-Software-Engineering
 Project : AgriVision-Edge
+
+
 Smallholder farmers and field agronomists frequently encounter crop foliar diseases in 
 rural agricultural zones where cellular connectivity is intermittent or unavailable, rendering 
 cloud-dependent diagnostic applications unusable. AgriVision-Edge addresses this gap as 
